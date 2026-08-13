@@ -1,0 +1,9 @@
+Chatbot ready! Type 'quit' to exit.
+>> User: Hello
+Bot: ...
+
+>> User: How are you?
+Bot: ...
+
+>> User: What can you do?
+Bot: ...

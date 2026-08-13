@@ -1,0 +1,5 @@
+Summary:
+ Generative AI models produce content such as text, images, audio, and video. LLMs are trained on massive text corpora and perform tasks such as translation, summarization, and question answering.
+
+Question: What are Large Language Models trained on?
+Answer: massive text corpora | Confidence: 0.xxx
